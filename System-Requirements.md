@@ -39,4 +39,4 @@
 - периодически обновляйте приложение до последней версии.
 
 ## Иллюстрации
-<img width="1650" height="741" alt="image" src="https://github.com/user-attachments/assets/082462bb-fba3-439f-8fd7-1da904dc0c9d" />
+<img width="386" height="753" alt="image" src="https://github.com/user-attachments/assets/0212a16f-c777-4b7a-9544-3a056e1d9831" />
