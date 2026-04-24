@@ -12,7 +12,6 @@
 - [Личный кабинет](User-Dashboard)
 - [Подписка и оплата](Subscription-and-Payment)
 - [Подключение к VPN](VPN-Connection)
-- [Выбор сервера](Server-Selection)
 - [Уведомления](Notifications)
 - [Техническая поддержка](Support)
 - [Руководство модератора](Moderator-Guide)
