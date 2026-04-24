@@ -69,6 +69,7 @@
 - наличие автопродления, если оно предусмотрено.
 
 ## Иллюстрации
+<img width="936" height="766" alt="image" src="https://github.com/user-attachments/assets/d0173c13-898b-437f-8679-18442b365f40" />
 
 
 
