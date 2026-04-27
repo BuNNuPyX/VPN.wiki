@@ -33,7 +33,7 @@ VPN-Service — это сервис, предназначенный для ор�
 7. Выполните оплату.
 8. После активации подписки откройте главное меню.
 9. Нажмите на иконку для подключения «Подключиться».
-<img width="496" height="953" alt="image" src="https://github.com/user-attachments/assets/a6c7593e-6b8b-4be0-bbac-99ab48584da4" />
+<img width="377" height="684" alt="image" src="https://github.com/user-attachments/assets/48353640-a07f-47bf-8ba0-3f9bd936d564" />
 
 ## Что нужно подготовить заранее
 Перед началом использования рекомендуется:
