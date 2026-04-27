@@ -22,11 +22,14 @@ VPN-Service — это сервис, предназначенный для ор�
 2. Перейдите на экран регистрации.
 3. Создайте учетную запись, указав email, имя и пароль.
 <img width="633" height="959" alt="image" src="https://github.com/user-attachments/assets/4266fa9f-8c9a-4685-9789-898bd235b616" />
+
 4. После регистрации выполните вход.
 5. Перейдите в раздел тарифов.
 <img width="376" height="725" alt="image" src="https://github.com/user-attachments/assets/4f7dbb13-8785-4746-996f-7d7fcc43fa84" />
+
 6. Выберите подходящий тарифный план.
 <img width="399" height="730" alt="image" src="https://github.com/user-attachments/assets/ea4d7131-603b-4649-ba37-6bdd24b09da5" />
+
 7. Выполните оплату.
 8. После активации подписки откройте главное меню.
 9. Нажмите на иконку для подключения «Подключиться».
