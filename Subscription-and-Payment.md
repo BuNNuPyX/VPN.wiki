@@ -14,8 +14,6 @@
 
 Порядок оплаты: выберите тариф, нажмите кнопку оплаты, система откроет встроенный экран оплаты.
 
-<img width="376" height="725" alt="Снимок экрана 2026-04-27 150945" src="https://github.com/user-attachments/assets/a4d7dcb9-594f-41fc-9c76-942e9bb3a7a9" />
-
 Выберите способ оплаты.
 
 <img width="397" height="764" alt="image" src="https://github.com/user-attachments/assets/a699dc79-1831-4ba8-b42e-078c727551cc" />
